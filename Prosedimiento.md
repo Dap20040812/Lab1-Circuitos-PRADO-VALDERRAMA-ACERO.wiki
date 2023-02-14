@@ -9,4 +9,7 @@ $$\{{9.1k\ohm} \cdot {i_{1}}}-{{3k\ohm} \cdot {i_{2}}={25v}}$$
 *Malla 2*
 $$\{{2k\ohm} \cdot {i_{2}}}+{{3.9k\ohm} \cdot {i_{2}}}+{{6.2k\ohm} \cdot {i_{2}}}+{{3k\ohm} \cdot {({i_{2}} - {i_{1}})}} = {0}$$
 $$\{{{15.1k\ohm} \cdot {i_{2}}}-{{3k\ohm} \cdot {i_{1}}}={0}}$$
+
 \
+$$\{{9.1k\ohm} \cdot {i_{1}}}-{{3k\ohm} \cdot {i_{2}}={25v}}$$
+$$\{{{15.1k\ohm} \cdot {i_{2}}}-{{3k\ohm} \cdot {i_{1}}}={0}}$$
